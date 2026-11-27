@@ -8,7 +8,7 @@
    version="1.1"
    id="svg5"
    xml:space="preserve"
-   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
    sodipodi:docname="Sleep_report_glossary.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -26,14 +26,14 @@
      inkscape:document-units="mm"
      showgrid="false"
      inkscape:zoom="0.98898723"
-     inkscape:cx="519.21803"
+     inkscape:cx="520.22916"
      inkscape:cy="416.08222"
-     inkscape:window-width="1920"
-     inkscape:window-height="1011"
+     inkscape:window-width="2560"
+     inkscape:window-height="1358"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer1" /><defs
+     inkscape:current-layer="a2620" /><defs
      id="defs2"><rect
        x="34.836774"
        y="106.61554"
@@ -103,111 +103,79 @@
          xml:space="preserve"
          transform="matrix(0.26458333,0,0,0.26458333,-1.5875,-0.52916663)"
          id="text719"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.5;font-family:'Open Sans', verdana, arial, sans-serif;-inkscape-font-specification:'Open Sans, verdana, arial, sans-serif';text-align:center;white-space:pre;shape-inside:url(#rect721);display:inline;fill:#000000;fill-opacity:0.999976;stroke-width:1.88976"
-         x="-526.08917"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.5;font-family:'Open Sans', verdana, arial, sans-serif;-inkscape-font-specification:'Open Sans, verdana, arial, sans-serif';text-align:start;white-space:pre;shape-inside:url(#rect721);display:inline;fill:#000000;fill-opacity:0.999976;stroke-width:1.88976"
+         x="-1060.9186"
          y="0"><tspan
            x="34.835938"
            y="120.09585"
-           id="tspan3009"><tspan
-             style="font-weight:bold"
-             id="tspan3005">Chronotype</tspan><tspan
-             style="text-align:start;text-anchor:start"
-             id="tspan3007"> - A person's natural inclination with regard to the timing of sleep and activity periods. Here, we have classified chronotypes into two categories: morning larks </tspan></tspan><tspan
+           id="tspan2"><tspan
+   style="font-weight:bold"
+   id="tspan1">Chronotype</tspan> - A person's natural inclination with regard to the timing of sleep and activity periods. Here, we have classified chronotypes into two categories: morning larks </tspan><tspan
            x="34.835938"
            y="140.09581"
-           id="tspan3017"><tspan
-             style="text-align:start;text-anchor:start"
-             id="tspan3011">(who are more active in the morning) and evening owls (who are more active in the evening). See the </tspan><tspan
-             style="fill:#0000ff"
-             id="tspan3013">BioClocks UK factsheet</tspan><tspan
-             style="text-align:start;text-anchor:start"
-             id="tspan3015"> for more information on Chronotype.
-</tspan></tspan><tspan
+           id="tspan4">(who are more active in the morning) and evening owls (who are more active in the evening). See the <tspan
+   style="fill:#0000ff"
+   id="tspan3">BioClocks UK factsheet</tspan> for more information on Chronotype.
+</tspan><tspan
            x="34.835938"
            y="160.09576"
-           id="tspan3021"><tspan
-             style="text-align:start;text-anchor:start"
-             id="tspan3019"> 
-</tspan></tspan><tspan
+           id="tspan5"> 
+</tspan><tspan
            x="34.835938"
            y="180.09572"
-           id="tspan3027"><tspan
-             style="font-weight:bold"
-             id="tspan3023">Sleep duration</tspan><tspan
-             style="text-align:start;text-anchor:start"
-             id="tspan3025"> - The number of hours slept each night, not counting time spent awake in bed.
-</tspan></tspan><tspan
+           id="tspan7"><tspan
+   style="font-weight:bold"
+   id="tspan6">Sleep duration</tspan> - The number of hours slept each night, not counting time spent awake in bed.
+</tspan><tspan
            x="34.835938"
            y="200.09567"
-           id="tspan3031"><tspan
-             style="text-align:start;text-anchor:start"
-             id="tspan3029">
-</tspan></tspan><tspan
+           id="tspan8">
+</tspan><tspan
            x="34.835938"
            y="220.09563"
-           id="tspan3037"><tspan
-             style="font-weight:bold"
-             id="tspan3033">Sleep efficiency </tspan><tspan
-             style="text-align:start;text-anchor:start"
-             id="tspan3035">- The percentage of time spent asleep while in bed.
-</tspan></tspan><tspan
+           id="tspan10"><tspan
+   style="font-weight:bold"
+   id="tspan9">Sleep efficiency </tspan>- The percentage of time spent asleep while in bed.
+</tspan><tspan
            x="34.835938"
            y="240.09558"
-           id="tspan3041"><tspan
-             style="text-align:start;text-anchor:start"
-             id="tspan3039">
-</tspan></tspan><tspan
+           id="tspan11">
+</tspan><tspan
            x="34.835938"
            y="260.09553"
-           id="tspan3047"><tspan
-             style="font-weight:bold"
-             id="tspan3043">Sleep regularity</tspan><tspan
-             style="text-align:start;text-anchor:start"
-             id="tspan3045"> - A measure of how consistent your sleep and wake times are, on a scale from 0 to 100.
-</tspan></tspan><tspan
+           id="tspan13"><tspan
+   style="font-weight:bold"
+   id="tspan12">Sleep regularity</tspan> - A measure of how consistent your sleep and wake times are, on a scale from 0 to 100.
+</tspan><tspan
            x="34.835938"
            y="280.09549"
-           id="tspan3051"><tspan
-             style="text-align:start;text-anchor:start"
-             id="tspan3049">
-</tspan></tspan><tspan
+           id="tspan14">
+</tspan><tspan
            x="34.835938"
            y="300.09543"
-           id="tspan3057"><tspan
-             style="font-weight:bold"
-             id="tspan3053">Social Jet-Lag</tspan><tspan
-             style="text-align:start;text-anchor:start"
-             id="tspan3055"> - The difference in sleep timing between weekdays and weekends. A higher value indicates means that you tend to stay up later and wake up later on </tspan></tspan><tspan
+           id="tspan16"><tspan
+   style="font-weight:bold"
+   id="tspan15">Social Jet-Lag</tspan> - The difference in sleep timing between weekdays and weekends, in hours. A higher value indicates that you tend to stay up later and wake up later on </tspan><tspan
            x="34.835938"
            y="320.09537"
-           id="tspan3061"><tspan
-             style="text-align:start;text-anchor:start"
-             id="tspan3059">weekends compared to weekdays.
-</tspan></tspan><tspan
+           id="tspan17">weekends compared to weekdays.
+</tspan><tspan
            x="34.835938"
            y="340.09531"
-           id="tspan3065"><tspan
-             style="text-align:start;text-anchor:start"
-             id="tspan3063">
-</tspan></tspan><tspan
+           id="tspan18">
+</tspan><tspan
            x="34.835938"
            y="360.09524"
-           id="tspan3071"><tspan
-             style="font-weight:bold"
-             id="tspan3067">Somnofy</tspan><tspan
-             style="text-align:start;text-anchor:start"
-             id="tspan3069"> - A device that uses radar technology to monitor sleep patterns, including movements and breathing.
-</tspan></tspan><tspan
+           id="tspan20"><tspan
+   style="font-weight:bold"
+   id="tspan19">Somnofy</tspan> - A device that uses radar technology to monitor sleep patterns, including movements and breathing.
+</tspan><tspan
            x="34.835938"
            y="380.09518"
-           id="tspan3075"><tspan
-             style="text-align:start;text-anchor:start"
-             id="tspan3073">
-</tspan></tspan><tspan
+           id="tspan21">
+</tspan><tspan
            x="34.835938"
            y="400.09512"
-           id="tspan3081"><tspan
-             style="font-weight:bold"
-             id="tspan3077">Time to fall asleep</tspan><tspan
-             style="text-align:start;text-anchor:start"
-             id="tspan3079"> - The average time between getting into bed and falling asleep.</tspan></tspan></text></a></g></svg>
+           id="tspan23"><tspan
+   style="font-weight:bold"
+   id="tspan22">Time to fall asleep</tspan> - The average time between getting into bed and falling asleep.</tspan></text></a></g></svg>

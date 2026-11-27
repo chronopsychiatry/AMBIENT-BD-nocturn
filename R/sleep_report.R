@@ -41,7 +41,7 @@ sleep_report <- function(sessions, title = "", output_file = "Sleep_report.pdf")
     "Charles J. Sharp, CC BY-SA 4.0"
   )
   stats$sleep_regularity <- round(100 * (1 - sd_time(sessions$time_at_midsleep) / 2))
-  stats$social_jet_lag <- round(social_jet_lag(sessions = sessions), 2)
+  stats$social_jet_lag <- paste0(round(social_jet_lag(sessions = sessions), 2), "h")
 
   clock_plot <- plot_sleep_clock(sessions) +
     ggplot2::scale_color_manual(
