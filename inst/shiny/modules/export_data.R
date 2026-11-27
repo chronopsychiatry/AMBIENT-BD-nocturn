@@ -1,7 +1,7 @@
 export_data_ui <- function(id) {
   ns <- shiny::NS(id)
   shiny::tagList(
-    shiny::h4("Raw Data"),
+    shiny::h4("Filtered Data"),
     shiny::downloadButton(
       outputId = ns("download_sessions"),
       label = "Sessions"
