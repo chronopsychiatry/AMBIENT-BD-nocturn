@@ -93,8 +93,8 @@ tagList(
         bslib::navset_card_tab(
           id = "main_tabs_tables",
           bslib::nav_panel("Summary", summary_ui("summary")),
-          bslib::nav_panel("Compliance", compliance_ui("compliance"), value = "compliance_tab"),
-          bslib::nav_panel("Filtering", filtering_tab("filtering"), value = "filtering_tab"),
+          bslib::nav_panel("Duplicate sessions", compliance_ui("compliance"), value = "compliance_tab"),
+          bslib::nav_panel("Removed sessions", filtering_tab("filtering"), value = "filtering_tab"),
           bslib::nav_panel("Annotation", annotation_ui("annotation"), value = "annotation_tab"),
           bslib::nav_panel("Sleep Regularity", sleep_regularity_ui("sleep_regularity"), value = "sleep_regularity_tab"),
         ),
