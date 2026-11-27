@@ -44,6 +44,8 @@ plot_sleep_bubbles <- function(sessions, color_by = "default", bubble_size = 10)
     color_scale <- ggplot2::scale_color_identity()
   }
 
+  date_range <- max(sessions$night) - min(sessions$night)
+
   ggplot2::ggplot(sessions, color_aes) +
     ggplot2::annotate(
       "rect",
@@ -53,6 +55,7 @@ plot_sleep_bubbles <- function(sessions, color_by = "default", bubble_size = 10)
     ) +
     ggplot2::geom_point(size = bubble_size, alpha = 0.5) +
     color_scale +
+    ggplot2::scale_x_date(date_breaks = paste(as.numeric(date_range) / 10, units(date_range))) +
     ggplot2::labs(
       x = NULL,
       y = "Sleep Duration (hours)",
