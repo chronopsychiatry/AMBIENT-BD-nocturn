@@ -4,7 +4,7 @@
 \alias{keep_longest}
 \title{Remove duplicate sessions by keeping only the longest}
 \usage{
-keep_longest(sessions)
+keep_longest(sessions, return_mask = FALSE)
 }
 \arguments{
 \item{sessions}{The sessions dataframe to process}

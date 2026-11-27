@@ -107,6 +107,5 @@ test_that("get_removed_sessions handles reverse input", {
 test_that("keep_longest works as expected", {
   filtered_sessions <- keep_longest(sessions)
   expected_result <- sessions[c(1, 4, 5), ]
-  rownames(expected_result) <- NULL
   expect_equal(filtered_sessions, expected_result)
 })

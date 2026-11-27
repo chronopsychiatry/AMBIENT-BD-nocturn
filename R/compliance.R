@@ -194,9 +194,10 @@ get_removed_sessions <- function(sessions, filtered_sessions) {
     remove_sessions_no_sleep()
 }
 
-#' Remove duplicate sessions by keeping only the longest
+#' Remove duplicate sessions by keeping only the longest per night
 #'
 #' @param sessions The sessions dataframe to process
+#' @param return_mask If TRUE, return a logical vector indicating the sessions to keep (longest per night)
 #' @details This function uses columns:
 #' - `night`
 #' - `sleep_period`
@@ -206,10 +207,19 @@ get_removed_sessions <- function(sessions, filtered_sessions) {
 #' @family filtering
 #' @examples
 #' keep_longest(example_sessions)
-keep_longest <- function(sessions) {
+keep_longest <- function(sessions, return_mask = FALSE) {
   check_session_colnames(sessions, c("night", "sleep_period"))
-  sessions |>
+  to_keep <- sessions |>
     dplyr::arrange(dplyr::desc(.data$sleep_period)) |>
-    dplyr::distinct(.data$night, .keep_all = TRUE) |>
-    dplyr::arrange(.data$night)
+    dplyr::distinct(.data$night, .keep_all = TRUE)
+
+  mask <- sessions$id %in% to_keep$id
+
+  mask[is.na(mask)] <- FALSE
+
+  if (return_mask) {
+    mask
+  } else {
+    sessions[mask, ]
+  }
 }
