@@ -125,7 +125,7 @@ get_comparison_summary_table <- function(secondary_sessions) {
       earliest_night = min(.data$night) |> format("%Y-%m-%d"),
       latest_night = max(.data$night) |> format("%Y-%m-%d"),
       n_removed = as.integer(mean(.data$n_removed)),
-      n_non_complying = as.integer(mean(.data$n_non_complying))
+      n_duplicates = as.integer(mean(.data$n_non_complying))
     )
 }
 
