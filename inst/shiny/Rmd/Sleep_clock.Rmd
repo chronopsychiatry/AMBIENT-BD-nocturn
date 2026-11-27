@@ -21,4 +21,8 @@ The Sleep Clock displays sleep onset and wake-up times on a 24h clock. Sleep ons
 
 ###### Colour by
 
-Colour each session according to one of the dataset variables. Supported variable types: categorical (text), numeric and datetime.
+Colour each session according to one of the dataset variables. Supported variable types: categorical (text), numeric and datetime. Possible selections:
+
+- default: the default colour scheme for the plot
+- annotation: manual annotations from the "Annotation" tab
+- Any variable from the session data

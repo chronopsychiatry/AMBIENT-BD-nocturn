@@ -20,4 +20,8 @@ The sleep spiral shows when the subject was asleep (purple) or awake (orange), w
 
 ###### Colour by
 
-Colour each "asleep" timepoint according to one of the epoch variables. "Awake" timepoints will be shown in grey. Supported variable types: categorical (text), numeric and datetime.
+Colour each "asleep" timepoint according to one of the epoch variables. "Awake" timepoints will be shown in grey. Supported variable types: categorical (text), numeric and datetime. Possible selections:
+
+- default: the default colour scheme for the plot
+- annotation: manual annotations from the "Annotation" tab
+- Any variable from the session data

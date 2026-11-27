@@ -23,7 +23,11 @@ Variable to be plotted (y-axis). Supported variable types: categorical (text), n
 
 ###### Colour by
 
-Colour each session according to one of the dataset variables. Supported variable types: categorical (text), numeric and datetime.
+Colour each session according to one of the dataset variables. Supported variable types: categorical (text), numeric and datetime. Possible selections:
+
+- default: the default colour scheme for the plot
+- annotation: manual annotations from the "Annotation" tab
+- Any variable from the session data
 
 ###### Exclude Zero Values
 

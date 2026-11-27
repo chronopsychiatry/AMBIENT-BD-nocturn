@@ -30,4 +30,8 @@ Whether to average the sleep onset and wakeup times. Possible values are:
 
 ###### Colour by
 
-Colour each session according to one of the dataset variables. Supported variable types: categorical (text), numeric and datetime. At present, this is only possible when "Group by" is set to "night". If there are multiple sessions per night, only the longest one will be kept.
+Colour each session according to one of the dataset variables. Supported variable types: categorical (text), numeric and datetime. At present, this is only possible when "Group by" is set to "night". If there are multiple sessions per night, only the longest one will be kept. Possible selections:
+
+- default: the default colour scheme for the plot
+- annotation: manual annotations from the "Annotation" tab
+- Any variable from the session data
