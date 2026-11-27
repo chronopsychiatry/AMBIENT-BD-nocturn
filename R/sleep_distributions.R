@@ -67,7 +67,7 @@ sleeptimes_boxplot <- function(sessions, circular = FALSE) {
       ),
       linewidth = 1.2
     ) +
-    ggplot2::scale_fill_manual(values = box_colors, guide = "none") +
+    ggplot2::scale_fill_manual(values = box_colors, guide = ggplot2::guide_legend(reverse = TRUE)) +
     ggplot2::scale_color_manual(values = box_colors, guide = "none") +
     ggplot2::scale_x_continuous(
       breaks = seq(0, 24, by = 2),
@@ -80,13 +80,16 @@ sleeptimes_boxplot <- function(sessions, circular = FALSE) {
     ggplot2::labs(
       title = NULL,
       x = NULL,
-      y = NULL
+      y = NULL,
+      fill = NULL
     ) +
     ggplot2::theme_minimal() +
     ggplot2::theme(
       plot.title = ggplot2::element_text(hjust = 0.5, size = 18),
       axis.text = ggplot2::element_text(size = 14),
       axis.title = ggplot2::element_text(size = 16),
+      legend.text = ggplot2::element_text(size = 14),
+      legend.position = "right",
       aspect.ratio = 1 / 4
     )
 
