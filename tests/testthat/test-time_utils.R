@@ -41,13 +41,13 @@ test_that("mean time outputs in correct format", {
 test_that("sd_time calculates the correct deviation for valid time strings", {
   time_vector <- c("2025-04-08 23:00:00", "2025-04-09 01:00:00")
   result <- sd_time(time_vector)
-  expect_equal(round(result, 2), 0.26)
+  expect_equal(round(result, 2), 1.01)
 })
 
 test_that("sd_time handles NA values gracefully", {
   time_vector <- c("2025-04-08 23:00:00", NA, "2025-04-09 01:00:00")
   result <- sd_time(time_vector)
-  expect_equal(round(result, 2), 0.26)
+  expect_equal(round(result, 2), 1.01)
 })
 
 test_that("sd_time handles empty input", {

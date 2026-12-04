@@ -63,7 +63,7 @@ sd_time <- function(time_vector, unit = "hour") {
     stats::na.omit() |>
     time_to_hours()
   circ <- circular::circular(times_in_hours, units = "hours", modulo = "asis")
-  circ_sd <- circular::sd.circular(circ)
+  circ_sd <- circular::sd.circular(circ) * 24 / (2 * pi)  # Convert radians to hours
   switch(unit,
     hour = circ_sd,
     minute = circ_sd * 60,
