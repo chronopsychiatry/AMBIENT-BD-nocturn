@@ -83,7 +83,7 @@ sessions_rules <- list(
   list(
     requires = "night",
     produces = "is_workday",
-    apply = \(df) dplyr::mutate(df, is_workday = !(weekdays(night) %in% c("Saturday", "Sunday")))
+    apply = \(df) dplyr::mutate(df, is_workday = !(weekdays(night) %in% c("Friday", "Saturday")))
   )
 )
 
