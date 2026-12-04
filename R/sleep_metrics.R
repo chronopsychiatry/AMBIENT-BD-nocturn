@@ -36,6 +36,8 @@ interdaily_stability <- function(epochs) {
 #'
 #' This function calculates the Social Jet Lag (SJL) metric as the difference in mid-sleep times
 #' between workdays and free days.
+#' Positive values indicate earlier wake-up on workdays than non-workdays.
+#' Negative values indicate later wake-up on workdays than non-workdays.
 #' @param sessions The sessions data frame
 #' @details This function uses columns:
 #' - `time_at_midsleep`
@@ -55,8 +57,8 @@ social_jet_lag <- function(sessions) {
       mean_midsleep = mean_time(.data$time_at_midsleep, unit = "hour"), .groups = "drop"
     )
 
-  sessions$mean_midsleep[!sessions$is_workday] -
-    sessions$mean_midsleep[sessions$is_workday]
+  circ_time_diff(sessions$mean_midsleep[!sessions$is_workday],
+                 sessions$mean_midsleep[sessions$is_workday])
 }
 
 #' Calculate the Chronotype
@@ -136,7 +138,7 @@ composite_phase_deviation <- function(sessions) {
     remove_sessions_no_sleep() |>
     dplyr::arrange(.data$night) |>
     dplyr::mutate(midsleep_h = time_to_hours(.data$time_at_midsleep),
-                  mistiming = chronotype - .data$midsleep_h,
+                  mistiming = circ_time_diff(chronotype, .data$midsleep_h),
                   irregularity = .data$midsleep_h - dplyr::lag(.data$midsleep_h)) |>
     dplyr::summarise(cpd = mean(sqrt(.data$mistiming^2 + .data$irregularity^2), na.rm = TRUE)) |>
     dplyr::pull(.data$cpd)

@@ -15,6 +15,8 @@ The Social Jet Lag (SJL) value in hours
 \description{
 This function calculates the Social Jet Lag (SJL) metric as the difference in mid-sleep times
 between workdays and free days.
+Positive values indicate earlier wake-up on workdays than non-workdays.
+Negative values indicate later wake-up on workdays than non-workdays.
 }
 \details{
 This function uses columns:

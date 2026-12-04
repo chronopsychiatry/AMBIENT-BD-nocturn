@@ -2,18 +2,20 @@
 % Please edit documentation in R/compliance.R
 \name{keep_longest}
 \alias{keep_longest}
-\title{Remove duplicate sessions by keeping only the longest}
+\title{Remove duplicate sessions by keeping only the longest per night}
 \usage{
 keep_longest(sessions, return_mask = FALSE)
 }
 \arguments{
 \item{sessions}{The sessions dataframe to process}
+
+\item{return_mask}{If TRUE, return a logical vector indicating the sessions to keep (longest per night)}
 }
 \value{
 The sessions dataframe with duplicate sessions removed
 }
 \description{
-Remove duplicate sessions by keeping only the longest
+Remove duplicate sessions by keeping only the longest per night
 }
 \details{
 This function uses columns:
