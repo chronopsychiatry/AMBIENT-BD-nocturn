@@ -46,12 +46,15 @@ sleep_regularity_server <- function(id, common) {
       s <- sessions()
       validate_columns(s, c("time_at_midsleep", "is_workday", "night", "sleep_period"))
       if (is.null(s) || nrow(s) == 0) return(rep(NA, length(metric_names_sessions)))
-      c(
+      values <- c(
         sd_time(s$time_at_midsleep, unit = "hour"),
         social_jet_lag(s),
         composite_phase_deviation(s),
         chronotype(s)
       )
+      paste0(stringr::str_pad(floor(values), 2, pad = "0"),
+             ":",
+             stringr::str_pad(round(values %% 1 * 60), 2, pad = "0"))
     })
 
     metric_values_epochs <- shiny::reactive({
@@ -82,7 +85,7 @@ sleep_regularity_server <- function(id, common) {
                   shiny::actionLink(ns(paste0("metric_", metric_ids_sessions[i])), metric_names_sessions[i])
                 ),
                 shiny::tags$td(
-                  round(metric_values_sessions()[i], 2)
+                  metric_values_sessions()[i]
                 )
               )
             })
