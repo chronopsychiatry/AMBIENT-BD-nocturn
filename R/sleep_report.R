@@ -31,16 +31,12 @@ sleep_report <- function(sessions, title = "", output_file = "Sleep_report.pdf")
   stats <- list()
   stats$time_to_fall_asleep <- round(mean(sessions$sleep_onset_latency, na.rm = TRUE) / 60)
   stats$sleep_efficiency <- round(mean(sessions$sleep_period, na.rm = TRUE) / mean(sessions$time_in_bed, na.rm = TRUE) * 100)
-  stats$chronotype <- ifelse(chronotype(sessions = sessions) < 4.25, "Morning Lark", "Evening Owl")
-  stats$chronotype_image <- ifelse(stats$chronotype == "Morning Lark",
-    "Morning_Lark.jpg",
-    "Evening_Owl.JPG"
-  )
-  stats$chronotype_credit <- ifelse(stats$chronotype == "Morning Lark",
-    "Artemy Voikhansky, CC BY-SA 4.0",
-    "Charles J. Sharp, CC BY-SA 4.0"
-  )
-  stats$sleep_regularity <- round(100 * (1 - sd_time(sessions$time_at_midsleep) / 2))
+  chronotype <- chronotype(sessions = sessions)
+  stats$chronotype <- paste0(floor(chronotype),
+                             ":",
+                             round((chronotype - floor(chronotype)) * 60))
+
+  stats$sleep_regularity <- round(1 / sd_time(sessions$time_at_midsleep), 1)
   stats$social_jet_lag <- paste0(round(social_jet_lag(sessions = sessions), 2), "h")
 
   clock_plot <- plot_sleep_clock(sessions) +
@@ -92,10 +88,7 @@ sleep_report <- function(sessions, title = "", output_file = "Sleep_report.pdf")
       chronotype = stats$chronotype,
       sleep_regularity = stats$sleep_regularity,
       social_jet_lag = stats$social_jet_lag,
-      credits = c(nocturn_version, stats$chronotype_credit)
-    ),
-    images = list(
-      chronotype_image = paste0(template_path, "/", stats$chronotype_image)
+      credits = nocturn_version
     )
   )
 
