@@ -159,16 +159,19 @@ composite_phase_deviation <- function(sessions) {
 sleep_regularity_index <- function(epochs) {
   check_epoch_colnames(epochs, c("timestamp", "is_asleep"))
 
+  round_any <- function(x, accuracy) {
+    round(x / accuracy) * accuracy
+  }
+
   epochs <- epochs |>
     dplyr::mutate(
-      timestamp = floor(as.numeric(.data$timestamp))
+      timestamp = round_any(as.numeric(.data$timestamp), accuracy = 30)
     )
 
   p_same <- data.frame(timestamp = seq(min(epochs$timestamp), max(epochs$timestamp), by = 30)) |>
     dplyr::left_join(epochs, by = "timestamp") |>
-    dplyr::mutate(is_asleep = ifelse(is.na(.data$is_asleep), 0, .data$is_asleep),
-                  is_asleep_nextday = dplyr::lead(.data$is_asleep, n = 24 * 60 * 2)) |> # 24h = 2880 epochs of 30s
-    dplyr::mutate(same_state = .data$is_asleep == .data$is_asleep_nextday) |>
+    dplyr::mutate(is_asleep_nextday = dplyr::lead(.data$is_asleep, n = 24 * 60 * 2),  # 24h = 2880 epochs of 30s
+                  same_state = .data$is_asleep == .data$is_asleep_nextday) |>
     dplyr::summarise(p_same = mean(.data$same_state, na.rm = TRUE)) |>
     dplyr::pull(p_same)
 

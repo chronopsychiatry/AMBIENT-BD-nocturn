@@ -37,6 +37,6 @@ test_that("composite_phase_deviation works", {
 })
 
 test_that("sleep_regularity_index works", {
-  result <- sleep_regularity_index(epochs)
-  expect_equal(round(result), 99)
+  result <- sleep_regularity_index(example_epochs)
+  expect_equal(round(result), 55)
 })
