@@ -28,6 +28,7 @@ This function uses columns:
 }
 \examples{
   sessions1 <- data.frame(
+   id = c(1, 2, 3, 4, 5),
    time_at_wakeup = c("2025-03-03T11:24:11.524000+00:00",
                       "2025-03-03T14:44:11.524000+00:00",
                       "2025-03-03T18:24:11.524000+00:00",
@@ -38,6 +39,7 @@ This function uses columns:
  )
 
 sessions2 <- data.frame(
+   id = c(1, 2, 3, 4, 5),
    time_at_wakeup = c("2025-03-03T11:14:11.524000+00:00",
                       "2025-03-03T14:24:11.524000+00:00",
                       "2025-03-03T18:00:11.524000+00:00",
